@@ -1309,5 +1309,14 @@
       <itunes:duration>00:03:41</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Rab Ezra Nacach · Janucá 4</title>
+      <description>Rab Ezra Nacach · Janucá 4</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/shiurim-rab-ezra-nacach/Rab%20Ezra%20Nacach%20%C2%B7%20Januc%C3%A1%204.mp3" length="3430934" type="audio/mpeg"/>
+      <guid isPermaLink="false">Rab Ezra Nacach · Janucá 4.mp3</guid>
+      <pubDate>Tue, 01 Dec 2026 20:28:10 -0000</pubDate>
+      <itunes:duration>00:03:34</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
