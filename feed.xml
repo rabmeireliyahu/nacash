@@ -1336,5 +1336,14 @@
       <itunes:duration>00:03:00</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Rab Ezra Nacach · Janucá Luz Interna Luz Externa Cuál tienes Tú</title>
+      <description>Rab Ezra Nacach · Janucá Luz Interna Luz Externa Cuál tienes Tú</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/shiurim-rab-ezra-nacach/Rab%20Ezra%20Nacach%20%C2%B7%20Januc%C3%A1%20Luz%20Interna%20Luz%20Externa%20Cu%C3%A1l%20tienes%20T%C3%BA.mp3" length="44988950" type="audio/mpeg"/>
+      <guid isPermaLink="false">Rab Ezra Nacach · Janucá Luz Interna Luz Externa Cuál tienes Tú.mp3</guid>
+      <pubDate>Thu, 03 Dec 2026 13:34:54 -0000</pubDate>
+      <itunes:duration>00:46:51</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
