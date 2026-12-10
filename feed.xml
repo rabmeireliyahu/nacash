@@ -1345,5 +1345,14 @@
       <itunes:duration>00:46:51</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Rab Ezra Nacach · JANUCÁ IN NUEVO INICIO</title>
+      <description>Rab Ezra Nacach · JANUCÁ IN NUEVO INICIO</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/shiurim-rab-ezra-nacach/Rab%20Ezra%20Nacach%20%C2%B7%20JANUC%C3%81%20IN%20NUEVO%20INICIO.mp3" length="47688086" type="audio/mpeg"/>
+      <guid isPermaLink="false">Rab Ezra Nacach · JANUCÁ IN NUEVO INICIO.mp3</guid>
+      <pubDate>Thu, 10 Dec 2026 14:03:48 -0000</pubDate>
+      <itunes:duration>00:49:40</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
